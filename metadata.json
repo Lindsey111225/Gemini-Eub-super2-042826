@@ -1,0 +1,6 @@
+{
+  "name": "MDMDS - Medical Device Modification Decision System",
+  "description": "AI-powered regulatory expert system for TFDA medical device license modifications with artistic theme integration and advanced agent chaining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Orchestration", "Regulatory Decision Engine", "Thematic UI System"]
+}
